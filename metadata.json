@@ -1,0 +1,6 @@
+{
+  "name": "Strikepoint",
+  "description": "Fast-paced third-person tactical arena shooter with over-the-shoulder gunplay, slide movement, armor plates, loadouts, and combat bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
